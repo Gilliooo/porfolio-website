@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bill Grandy Tunjung | Portfolio</title>
-  <meta name="description" content="Personal portfolio of Bill Grandy Tunjung, a published IEEE researcher and Computer Science student building ML/AI projects across NLP, computer vision, and data science." />
+  <meta name="description" content="Personal portfolio of Bill Grandy Tunjung, a published IEEE researcher and Computer Science student. Projects in machine learning, NLP, computer vision and data analysis." />
   <meta property="og:title" content="Bill Grandy Tunjung | Portfolio" />
   <meta property="og:site_name" content="Bill Grandy Tunjung Portfolio" />
-  <meta property="og:description" content="My personal portfolio and a short introduction to who I am as a developer and ML/AI specialist. A published IEEE researcher and Computer Science student, I build machine learning projects across NLP, computer vision, and data science. Hand-built with vanilla JavaScript, GSAP, and Lenis smooth scrolling in a clean, terminal-inspired design." />
+  <meta property="og:description" content="I'm a Computer Science student at Binus University and a published IEEE researcher. See my projects in machine learning, NLP, computer vision and data analysis." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gillio.vercel.app/" />
   <meta property="og:image" content="https://gillio.vercel.app/image/og-cover.png" />
@@ -15,7 +15,7 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bill Grandy Tunjung | Portfolio" />
-  <meta name="twitter:description" content="My personal portfolio and a short introduction to who I am as a developer and ML/AI specialist. A published IEEE researcher and CS student building projects across NLP, computer vision, and data science." />
+  <meta name="twitter:description" content="I'm a Computer Science student at Binus University and a published IEEE researcher. See my projects in machine learning, NLP, computer vision and data analysis." />
   <meta name="twitter:image" content="https://gillio.vercel.app/image/og-cover.png" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23090909'/><text x='3' y='24' font-family='monospace' font-size='19' fill='%23c8c8c8'>%3E_</text></svg>" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
@@ -47,7 +47,7 @@
   <!-- ABOUT -->
   <section id="about">
     <div class="about-bar">
-      <span class="status-pill"><span class="status-dot"></span>available for 2026 roles</span>
+      <span class="status-pill"><span class="status-dot"></span>available for 2027 roles</span>
       <a href="mailto:billgrandytunjung@gmail.com" class="about-tagline">billgrandytunjung@gmail.com</a>
     </div>
     <div class="about-layout">
@@ -55,7 +55,7 @@
         <p class="hero-prompt"><span class="hero-path">~/portfolio</span> $ profile</p>
         <h1 class="hero-name">Bill Grandy Tunjung</h1>
         <p class="about-hook">ML/AI &middot; Data Scientist &middot; Published IEEE Researcher</p>
-        <p class="about-desc">I am a <strong>published IEEE researcher and Computer Science student at Binus University.</strong> I have hands on experience in <strong>machine learning, data mining, NLP, and computer vision</strong>, building ML pipelines that turn unstructured data into actionable insights.<br><br> I worked on projects that span handwriting recognition, professional profile classification, and IoT hardware development, contributing across the full lifecycle from ideation to deployment and publication.</p>
+        <p class="about-desc">I am a <strong>published IEEE researcher and Computer Science student at Binus University.</strong> I work in <strong>machine learning, data mining, NLP, and computer vision</strong>, mostly on messy input like handwriting, profile text and company filings.<br><br> I've built a handwriting-to-text app, a LinkedIn profile classifier and an Arduino smart ID card. My LinkedIn research was published at an IEEE conference, and I'm now an equity research intern at Bahana Sekuritas.</p>
         <div class="hero-stats">
           <div class="hero-stat"><span class="hero-stat-num">3.75</span><span class="hero-stat-label">GPA / 4.00</span></div>
           <div class="hero-stat"><span class="hero-stat-num">IEEE</span><span class="hero-stat-label">published author</span></div>
@@ -149,19 +149,19 @@
 
       <div class="project-card reveal"
         data-download="media/IDXAlert_v3.2.zip"
-        data-detail="Polls IDX's undocumented announcement API on an absolute tick grid anchored to the exchange's own clock | Keep-alive connection reuse and TLS session resumption so each poll costs one round trip | Two non-obvious bugs found by measurement: the API's pagination uses a page index (not a row offset), so an off-by-one silently returned the second page and hid the newest filing; and the bot protection required advertising an ALPN protocol list in the TLS handshake | User-configurable ticker and keyword filters cut routine noise by roughly a third | Ships as a single signed-free executable with a tray menu, desktop notifications, and a filter editor | Seven offline test suites including stubbed GUI toolkits so headless runs can't pass vacuously">
+        data-detail="Polls IDX's undocumented announcement API on an absolute tick grid anchored to the exchange's own clock | Keep-alive connection reuse and TLS session resumption so each poll costs one round trip | Measuring exposed two silent bugs. The API paginates by page index, so an off-by-one returned the second page and hid the newest filing. The bot protection also required an ALPN protocol list in the TLS handshake | User-configurable ticker and keyword filters cut routine noise by roughly a third | Ships as a single .exe file with a tray menu, desktop notifications, and a filter editor | Seven offline test suites, with stubbed GUI toolkits for headless runs">
         <span class="download-badge">Downloadable</span>
         <img class="project-img" src="image/idxalert.png" alt="IDXAlert - IDX Filing Monitor" loading="lazy" />
         <p class="project-kind">Systems · Desktop App</p>
         <h3>IDXAlert - IDX Filing Monitor</h3>
-        <p>A Windows tray app that watches the Indonesia Stock Exchange disclosure feed and notifies within a minute of a
-          filing going live. Measured median latency: 22 seconds across 38 live alerts.</p>
+        <p>A Windows tray app that watches the Indonesia Stock Exchange disclosure feed and notifies you within a minute of a
+          filing going live.</p>
         <div class="project-results">
           <p class="results-label">// results</p>
           <ul>
-            <li>Median 22 s end-to-end latency, worst case 23 s, across 38 live alerts</li>
-            <li>Ticker/keyword filters cut routine noise by ~33%</li>
-            <li>Two silent bugs found by measurement, not guesswork</li>
+            <li>Median delay of 22 s across 38 live alerts, 23 s at worst</li>
+            <li>Ticker and keyword filters cut routine noise by about a third</li>
+            <li>Measuring the delay exposed two silent bugs</li>
           </ul>
         </div>
         <div class="project-tags">
@@ -177,12 +177,12 @@
         <img class="project-img" src="image/linkedinpredictor.png" alt="High-Profile LinkedIn Predictor" loading="lazy" />
         <p class="project-kind">NLP · Machine Learning</p>
         <h3>High-Profile LinkedIn Predictor</h3>
-        <p>Reads LinkedIn profile text and predicts whether someone holds a high-level leadership role, using DistilBERT and a trained classifier to return a confidence score.</p>
+        <p>Reads the text of a LinkedIn profile and predicts whether the person holds a senior leadership role, with a confidence score. Uses DistilBERT and a trained classifier.</p>
         <div class="project-results">
           <p class="results-label">// results</p>
           <ul>
             <li>Trained on 1,800 profiles with BERT embeddings and PCA</li>
-            <li>Compared RF, Logistic Regression, Naive Bayes and SVC</li>
+            <li>Compared Random Forest, Logistic Regression, Naive Bayes and SVC</li>
             <li>Best model: Logistic Regression at 70.7% accuracy</li>
           </ul>
         </div>
@@ -203,13 +203,13 @@
         <img class="project-img" src="image/datanalysis/5.jpg" alt="Indonesian vs Global Movie Trends" loading="lazy" />
         <p class="project-kind">Data Analysis · Visualization</p>
         <h3>Indonesian vs. Global Movie Trends (2023–2025)</h3>
-        <p>Compares Indonesian and global film-genre consumption on streaming, built on FlixPatrol data across six periods with custom candlestick charts and trend lines.</p>
+        <p>Compares which film genres Indonesia and the rest of the world stream, using FlixPatrol data, custom candlestick charts and trend lines.</p>
         <div class="project-results">
           <p class="results-label">// results</p>
           <ul>
-            <li>Processed 1,260+ viewership records across 6 periods</li>
-            <li>Horror dominates Indonesia: 60% of local output, 70% of box office</li>
-            <li>Globally, Animation is the only genre with structural growth</li>
+            <li>1,260+ viewership records across six half-year periods</li>
+            <li>Horror makes up 60% of Indonesian film output and 70% of box office</li>
+            <li>Animation is the only genre growing globally</li>
           </ul>
         </div>
         <div class="project-tags">
@@ -222,15 +222,15 @@
       </div>
       
 
-      <div class="project-card reveal" data-link="https://layout-parser-computervision.streamlit.app/" data-github="https://github.com/Gilliooo/Layout-Parser-ComputerVision" data-detail="YOLO layout model segments each page into titles, lists, and paragraphs before any text recognition | Each region is passed to a TensorFlow/Keras character model; PaddleOCR DBNet handles noisier detection | Per-region design rebuilds output as structured Markdown, not flat text | 65.9% accuracy on noisy real-world data; still struggles with very messy handwriting">
+      <div class="project-card reveal" data-link="https://layout-parser-computervision.streamlit.app/" data-github="https://github.com/Gilliooo/Layout-Parser-ComputerVision" data-detail="YOLO layout model segments each page into titles, lists, and paragraphs before any text recognition | Each region is passed to a TensorFlow/Keras character model; PaddleOCR DBNet handles noisier detection | Rebuilds the regions as structured Markdown | 65.9% accuracy on noisy real-world data; still struggles with very messy handwriting">
         <img class="project-img" src="image/layoutparser.png" alt="Handwriting OCR to Text" loading="lazy" />
         <p class="project-kind">Computer Vision · Deep Learning</p>
         <h3>Handwriting OCR to Text</h3>
-        <p>Upload a photo of handwritten notes and get clean, structured Markdown back, powered by a YOLO layout model and a custom character-recognition model.</p>
+        <p>Upload a photo of handwritten notes and get structured Markdown back. A YOLO model finds the layout and a custom model reads the characters.</p>
         <div class="project-results">
           <p class="results-label">// results</p>
           <ul>
-            <li>Per-region pipeline outputs structured Markdown, not flat text</li>
+            <li>Keeps titles, lists and paragraphs separate in the output</li>
             <li>TensorFlow/Keras recognition with PaddleOCR detection</li>
             <li>65.9% accuracy on noisy, real-world handwriting</li>
           </ul>
@@ -248,13 +248,13 @@
         <img class="project-img" src="image/Gallery.png" alt="GalleryMaker - Image Layout Tool" loading="lazy" />
         <p class="project-kind">Front-End · Web App</p>
         <h3>GalleryMaker - Collage Layout Tool</h3>
-        <p>A browser-based collage editor for gallery-style image layouts, entirely client-side. Arrange photos across grid presets and export the result as a JPG.</p>
+        <p>A collage editor that runs entirely in the browser. Arrange photos on a grid, then export the result as a JPG.</p>
         <div class="project-results">
           <p class="results-label">// results</p>
           <ul>
-            <li>Fully client-side, no backend required</li>
-            <li>Customizable grid presets, gaps and backgrounds</li>
-            <li>One-click export to JPG via html2canvas</li>
+            <li>Runs without a backend</li>
+            <li>Grid presets with adjustable gaps and background color</li>
+            <li>Exports to JPG with html2canvas</li>
           </ul>
         </div>
         <div class="project-tags">
@@ -265,17 +265,17 @@
       </div>
       <div class="project-card reveal"
         data-gallery="image/travco/Home%20Page%20After%20Login.png,image/travco/Details%20Page%20Before%20Login.png,image/travco/Plan%20page.png,image/travco/Confirm%20Buy%20Ticket%20Offline.png,image/travco/Souvenirs%20Page.png,image/travco/Account%20Page.png"
-        data-detail="Designed end to end in Figma for INVFEST 7.0, reaching the finalist round | 20+ screens: onboarding, Explore feed, calendar trip planner, ticket flows, in-app maps, souvenir shop, and payment states | Design system with a fresh green palette and a consistent Explore, Plan, Account navigation">
+        data-detail="Designed end to end in Figma for INVFEST 7.0, reaching the finalist round | 20+ screens: onboarding, Explore feed, calendar trip planner, ticket flows, in-app maps, souvenir shop, and payment states | Green design system with Explore, Plan and Account navigation">
         <img class="project-img" src="image/travco/Home%20Page%20After%20Login.png" alt="TravCo travel app UI/UX design" loading="lazy" />
         <p class="project-kind">UI/UX Design · Figma</p>
         <h3>TravCo - Travel Companion App</h3>
-        <p>A travel companion app concept for discovering and planning trips around Indonesia. A high-fidelity UI/UX design and interactive prototype built in Figma.</p>
+        <p>A travel app concept for finding and planning trips around Indonesia, designed and prototyped in Figma.</p>
         <div class="project-results">
           <p class="results-label">// results</p>
           <ul>
             <li>Finalist at the INVFEST 7.0 UI/UX competition</li>
-            <li>20+ screens covering the full travel journey</li>
-            <li>Cohesive green design system: Explore, Plan, Account</li>
+            <li>20+ screens, from onboarding to tickets, maps and payment</li>
+            <li>Green design system with Explore, Plan and Account tabs</li>
           </ul>
         </div>
         <div class="project-tags">
@@ -286,17 +286,17 @@
           <span class="tag">Mobile App</span>
         </div>
       </div>
-      <div class="project-card reveal" data-link="https://gillywillynilly-landscapeclassifier.hf.space/" data-github="https://github.com/Gilliooo/LandscapeClassifier" data-detail="Custom CNN built and trained with Keras/TensorFlow | Returns the top-3 landscape predictions with confidence scores | Lightweight Flask backend serving a simple web UI">
+      <div class="project-card reveal" data-link="https://gillywillynilly-landscapeclassifier.hf.space/" data-github="https://github.com/Gilliooo/LandscapeClassifier" data-detail="Custom CNN built and trained with Keras/TensorFlow | Returns the top-3 landscape predictions with confidence scores | Small Flask backend with a simple web page">
         <img class="project-img" src="image/landscapeclassifier.png" alt="Landscape Classifier" loading="lazy" />
         <p class="project-kind">Computer Vision · Deep Learning</p>
         <h3>Landscape Classifier</h3>
-        <p>Analyzes an uploaded photo and predicts the type of landscape it shows. A custom-trained CNN returns the top-3 predictions with confidence scores.</p>
+        <p>Upload a photo and a custom-trained CNN returns its three most likely landscape types, each with a confidence score.</p>
         <div class="project-results">
           <p class="results-label">// results</p>
           <ul>
             <li>Custom CNN built and trained with Keras/TensorFlow</li>
-            <li>Returns top-3 predictions with confidence scores</li>
-            <li>Flask backend serving a lightweight web UI</li>
+            <li>Shows a confidence score for each of the top three</li>
+            <li>Served through a small Flask web app</li>
           </ul>
         </div>
         <div class="project-tags">
@@ -312,13 +312,13 @@
         <img class="project-img" src="image/trakr.png" alt="Trackr - Budget Tracker App" loading="lazy" />
         <p class="project-kind">Mobile · Full-Stack</p>
         <h3>Trackr - Budget Tracker App</h3>
-        <p>A mobile budgeting app built with Flutter to log expenses, monitor balance, and control personal finances, backed by a JWT-secured REST API.</p>
+        <p>A Flutter app for logging expenses, checking your balance and keeping to a budget.</p>
         <div class="project-results">
           <p class="results-label">// results</p>
           <ul>
-            <li>Client-server architecture with a JWT-secured REST backend</li>
-            <li>Expense CRUD with swipe-to-delete and a 50/30/20 split</li>
-            <li>Dashboard with FL Chart trends and an overspending indicator</li>
+            <li>REST backend with JWT sign-in</li>
+            <li>Swipe to delete expenses, and a budget split that starts at 50/30/20</li>
+            <li>Dashboard charts spending and flags overspending</li>
           </ul>
         </div>
         <div class="project-tags">
@@ -350,7 +350,7 @@
     <div class="publication-entry reveal">
       <p class="pub-title">Analyzing Key LinkedIn Profile Factors for Securing Employment with Leading Roles</p>
       <p class="pub-venue">2025 6th International Conference on Artificial Intelligence and Data Sciences (AiDAS)</p>
-      <p class="pub-abstract">This research that we have conducted analyzes which LinkedIn profile factors are most associated with securing high-level employment roles. Utilizing machine learning models and SHAP explainability, we found that recommendations, interests, experiences, and connections were more influential than popularity-based metrics such as follower count. The findings provide practical insights for professionals seeking to optimize their LinkedIn profiles and improve their career visibility.</p>
+      <p class="pub-abstract">We analyzed which LinkedIn profile factors are most associated with holding a high-level role. Using machine learning models and SHAP, we found that recommendations, interests, experience and connections mattered more than popularity measures such as follower count.</p>
       <a href="https://ieeexplore.ieee.org/document/11213607" class="pub-link">[link]</a>
     </div>
   </section>
@@ -362,14 +362,14 @@
     <div class="edu-entry reveal">
       <div class="edu-header">
         <div>
-          <p class="edu-degree">Bachelor's of Computer Science</p>
+          <p class="edu-degree">Bachelor of Computer Science</p>
           <p class="edu-institution">Bina Nusantara University &mdash; GPA 3.75 / 4.00</p>
         </div>
         <p class="edu-date">Sep 2023 &mdash; Present</p>
       </div>
       <ul class="edu-list">
         <li>Studied AI/ML engineering, data mining, and database technologies using Python, RStudio, RapidMiner, Excel, and SQL</li>
-        <li>Published research paper in IEEE's 2025 6th International Conference on Artificial Intelligence and Data Sciences (AiDAS)</li>
+        <li>Published a paper at the IEEE 2025 6th International Conference on Artificial Intelligence and Data Sciences (AiDAS)</li>
         <li>Relevant Courses: Data Mining, Database Technology, Scientific Computing, Machine Learning, Artificial Intelligence, Basic Statistics</li>
       </ul>
     </div>
@@ -383,7 +383,7 @@
         <p class="edu-date">Mar 2026 &mdash; Jun 2026</p>
       </div>
       <ul class="edu-list">
-        <li>Spring semester exchange program for computer science courses using Python</li>
+        <li>Spring semester of computer science courses in Python</li>
         <li>Relevant Courses: Cultural Industry &amp; Data Analysis, Information Security, Computer Graphics</li>
       </ul>
     </div>
@@ -406,9 +406,9 @@
         company-wide disclosures, treating each metric as one equation in ~11 unknowns and enumerating every solution consistent
         with the disclosed totals. Cut runtime to seconds using algebraic elimination and branch-and-bound pruning, and ranked
         candidate solutions against a calibrated reference set of historical rates.</li>
-        <li>Modeled Indonesian banking-system loan-to-deposit ratio on macro factors, aligning monthly and quarterly series into a
+        <li>Modeled the Indonesian banking system's loan-to-deposit ratio on macro factors, aligning monthly and quarterly series into a
         41-quarter panel and reducing four regressors to two on t-stat significance. Delivered upside/base/downside forecasts
-        through Q4 2026, validated against realized monthly data, in both a live-recalculating workbook and a reproducible
+        through Q4 2026, validated against realized monthly data, as a live workbook and a reproducible
         notebook.</li>
       </ul>
     </div>
@@ -422,9 +422,9 @@
         <p class="edu-date">Sep 2025 &mdash; Jan 2026</p>
       </div>
       <ul class="edu-list">
-        <li>Researched hardware components and development approach for a university IoT digital ID card project</li>
-        <li>Designed and built a physical Arduino-based smart ID card; received excellent reviews from 30 respondents at a university business festival</li>
-        <li>Conducted code and hardware quality assurance to ensure full product functionality prior to festival deployment</li>
+        <li>Researched the hardware and development approach for a university IoT digital ID card</li>
+        <li>Designed and built the Arduino-based card, which got excellent reviews from 30 respondents at a university business festival</li>
+        <li>Tested the code and hardware before the festival</li>
       </ul>
     </div>
 
@@ -437,8 +437,8 @@
         <p class="edu-date">Mar 2024 &mdash; Feb 2026</p>
       </div>
       <ul class="edu-list">
-        <li>Increased video interaction in Instagram Reels by 50% compared to previous year</li>
-        <li>Led the development and execution of multimedia campaigns to enhance organization visibility on campus, contributing to B-Preneur winning Best Organization of BINUS in academic year 2025/2026</li>
+        <li>Raised Instagram Reels interaction by 50% over the previous year</li>
+        <li>Led multimedia campaigns that raised B-Preneur's profile on campus and helped it win Best Organization of BINUS for 2025/2026</li>
       </ul>
     </div>
   </section>
@@ -447,7 +447,7 @@
   <footer id="footer">
     <div class="footer-inner reveal">
       <div class="footer-cta">
-        <p class="footer-prompt">$ echo "let's build something"</p>
+        <p class="footer-prompt">$ echo "email me"</p>
         <a href="mailto:billgrandytunjung@gmail.com" class="footer-mail">billgrandytunjung@gmail.com</a>
       </div>
       <div class="footer-links">
