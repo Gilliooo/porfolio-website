@@ -55,7 +55,7 @@
         <p class="hero-prompt"><span class="hero-path">~/portfolio</span> $ profile</p>
         <h1 class="hero-name">Bill Grandy Tunjung</h1>
         <p class="about-hook">ML/AI &middot; Data Scientist &middot; Published IEEE Researcher</p>
-        <p class="about-desc">I am a <strong>published IEEE researcher and Computer Science student at Binus University.</strong> I work in <strong>machine learning, data mining, NLP, and computer vision</strong>, mostly on messy input like handwriting, profile text and company filings.<br><br> I've built a handwriting-to-text app, a LinkedIn profile classifier and an Arduino smart ID card. My LinkedIn research was published at an IEEE conference, and I'm now an equity research intern at Bahana Sekuritas.</p>
+        <p class="about-desc">I'm a <strong>Computer Science student at Binus University and a published IEEE researcher.</strong> I build machine learning models and desktop tools. Two of those tools, <strong>IDXAlert and JCIAlert</strong>, are used by equity analysts to keep up with company filings and market news.<br><br>I also work as an equity research intern, where I use regression to study how <strong>macroeconomic indicators relate to company performance</strong>. My other projects cover NLP, computer vision and data analysis.</p>
         <div class="hero-stats">
           <div class="hero-stat"><span class="hero-stat-num">3.75</span><span class="hero-stat-label">GPA / 4.00</span></div>
           <div class="hero-stat"><span class="hero-stat-num">IEEE</span><span class="hero-stat-label">published author</span></div>
@@ -170,6 +170,33 @@
           <span class="tag">REST API</span>
           <span class="tag">TLS</span>
           <span class="tag">Systems</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal"
+        data-download="https://github.com/Gilliooo/jcialert/releases/download/v1.2.2/JCIAlert-1.2.2-portable.zip"
+        data-github="https://github.com/Gilliooo/jcialert"
+        data-detail="Matches headlines by ticker code, company name or bare symbol, each with its own confidence level | Groups later coverage of the same story into one alert | Optional alerts for nine macro indicators, including BI Rate, oil, gold and the rupiah | Searchable dashboard of every headline, with the reason each one was accepted or rejected | Runs from a folder with no install, and has 15 offline test suites">
+        <span class="download-badge">Downloadable</span>
+        <img class="project-img" src="image/jcialert.png" alt="JCIAlert popup listing new headlines by stock ticker" loading="lazy" />
+        <p class="project-kind">Systems · Desktop App</p>
+        <h3>JCIAlert - Stock News Monitor</h3>
+        <p>A Windows tray app that watches Indonesian financial news and pops up when a headline names a stock on your
+          watchlist. Equity analysts use it to follow news on the companies they cover.</p>
+        <div class="project-results">
+          <p class="results-label">// results</p>
+          <ul>
+            <li>Narrowed 6,379 logged headlines down to 680 alerts</li>
+            <li>One alert per story, even when several outlets cover it</li>
+            <li>Reads nine Indonesian news feeds</li>
+          </ul>
+        </div>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Windows</span>
+          <span class="tag">tkinter</span>
+          <span class="tag">RSS</span>
+          <span class="tag">Web Scraping</span>
         </div>
       </div>
 
@@ -397,19 +424,15 @@
       <div class="edu-header">
         <div>
           <p class="edu-degree">Equity Research Intern</p>
-          <p class="edu-institution">PT Bahana Sekuritas</p>
+          <p class="edu-institution">Indonesian securities firm</p>
         </div>
-        <p class="edu-date">Jul 2026 &mdash; Present</p>
+        <p class="edu-date">Aug 2026 &mdash; Present</p>
       </div>
       <ul class="edu-list">
-        <li>Built a tool that recovers per-product economics (yield, cost of funds, fee income, cost of credit, RWA) from banks'
-        company-wide disclosures, treating each metric as one equation in ~11 unknowns and enumerating every solution consistent
-        with the disclosed totals. Cut runtime to seconds using algebraic elimination and branch-and-bound pruning, and ranked
-        candidate solutions against a calibrated reference set of historical rates.</li>
-        <li>Modeled the Indonesian banking system's loan-to-deposit ratio on macro factors, aligning monthly and quarterly series into a
-        41-quarter panel and reducing four regressors to two on t-stat significance. Delivered upside/base/downside forecasts
-        through Q4 2026, validated against realized monthly data, as a live workbook and a reproducible
-        notebook.</li>
+        <li>Built a model linking industry loan growth to nominal GDP growth from 2006 to 2025, then extended it to six listed banks. Each 1 pp of GDP growth maps to about 1.1 pp of loan growth.</li>
+        <li>Built a USD/IDR forecasting model. Over a 44-month out-of-sample test its average error was IDR 407, against 757 for a no-change forecast.</li>
+        <li>Built an Excel workbook that shows how loan growth, margins and credit cost at six banks respond to oil, palm oil, rupiah and rice prices.</li>
+        <li>Collected and validated the financial statements of 10 listed banks into one dataset.</li>
       </ul>
     </div>
 
