@@ -297,7 +297,6 @@ section {
 
 .about-layout {
   display: flex;
-  gap: 200px;
   align-items: center;
   width: 100%;
   flex: 1;
@@ -423,50 +422,6 @@ section {
   background-color: #ffffff;
   border-color: #ffffff;
   color: #111111;
-}
-
-.about-image {
-  width: 360px;
-  flex-shrink: 0;
-  position: relative;
-}
-
-.about-image::before,
-.about-image::after {
-  content: '';
-  position: absolute;
-  width: 18px;
-  height: 18px;
-  border: 1px solid var(--accent);
-  opacity: 0.55;
-  pointer-events: none;
-}
-
-.about-image::before {
-  top: -7px;
-  left: -7px;
-  border-right: none;
-  border-bottom: none;
-}
-
-.about-image::after {
-  bottom: -7px;
-  right: -7px;
-  border-left: none;
-  border-top: none;
-}
-
-.about-image img {
-  width: 100%;
-  display: block;
-  border: 2px solid var(--border);
-  filter: grayscale(0.15) contrast(1.02);
-  transition: filter 0.4s, border-color 0.4s;
-}
-
-.about-image:hover img {
-  filter: grayscale(0) contrast(1.05);
-  border-color: var(--dim);
 }
 
 /* ─── TECH STACK ─── */
@@ -1181,12 +1136,40 @@ section {
   *, *::before, *::after { cursor: auto !important; }
 }
 
-/* Tablet (≤1024px) */
-@media (max-width: 1024px) {
-  .about-layout {
-    gap: 60px;
+/* Desktop and tablet: whole site at 90%, intro centered.
+   Phones keep full size and left alignment. */
+@media (min-width: 769px) {
+  nav,
+  section,
+  footer,
+  .modal-box {
+    zoom: 0.9;
   }
 
+  #about {
+    min-height: calc((100vh - 47px) / 0.9);
+  }
+
+  .about-bar,
+  .about-layout,
+  .hero-stats,
+  .social-links,
+  .cv-actions {
+    justify-content: center;
+  }
+
+  .about-text {
+    flex: 0 1 900px;
+    text-align: center;
+  }
+
+  .about-desc {
+    text-align: center;
+  }
+}
+
+/* Tablet (≤1024px) */
+@media (max-width: 1024px) {
   .projects-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1244,16 +1227,6 @@ section {
   #about {
     min-height: auto;
     padding-top: 40px;
-  }
-
-  .about-layout {
-    flex-direction: column;
-    gap: 32px;
-  }
-
-  .about-image {
-    width: 100%;
-    max-width: 300px;
   }
 
   .about-desc {
